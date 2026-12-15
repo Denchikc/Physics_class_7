@@ -20,12 +20,12 @@ input[inputmode]{width:8em;max-width:50%}button,select,input{min-height:44px}
 @media(max-width:590px){body{padding:12px;font-size:16px}nav button{padding:8px;font-size:15px}nav{display:grid;grid-template-columns:repeat(3,1fr)}nav button:nth-child(n+4){grid-column:span 1}nav button:last-child{grid-column:span 2}#task{margin:10px 0}}
 @media(max-width:370px){nav{grid-template-columns:repeat(2,minmax(0,1fr))}nav button{white-space:normal;min-width:0}nav button:last-child{grid-column:span 2}}
 </style>
-<header><a href="../index.html">← Все уроки</a><a href="variant-1.mp4" download>Скачать MP4</a></header>
+<header><a href="../index.html">← Все уроки</a><a href="variant-1.mp4?v=sv1" download>Скачать MP4</a></header>
 <h1>Контрольная · Вариант 1</h1>
 <nav aria-label="Задачи"></nav>
 <p id="task"></p>
-<video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Разбор пяти задач" data-src="variant-1.mp4">
-<track kind="subtitles" srclang="ru" label="Русский" src="subs.vtt">
+<video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Разбор пяти задач" data-src="variant-1.mp4?v=sv1">
+<track kind="subtitles" srclang="ru" label="Русский" src="subs.vtt?v=sv1">
 </video>
 <div id="gate" hidden aria-live="polite">
 <strong id="prompt"></strong>
@@ -42,7 +42,7 @@ input[inputmode]{width:8em;max-width:50%}button,select,input{min-height:44px}
 <button id="explain">Показать разбор</button>
 </details>
 <details><summary>Ещё одна задача на эту тему</summary><p id="extra"></p><details><summary>Сверить ответ</summary><p id="key"></p></details></details>
-<script src="chapters.js"></script>
-<script src="captions.js"></script>
+<script src="chapters.js?v=sv1"></script>
+<script src="captions.js?v=sv1"></script>
 <script src="player.js"></script>
 </html>
