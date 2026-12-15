@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контрольная · Вариант 1 — Физика, 7 класс</title>
+<style>
+*{box-sizing:border-box}body{max-width:910px;margin:auto;padding:18px;background:#0a1523;color:#f6faff;font:17px/1.45 system-ui,sans-serif}
+a,summary{color:#83dbf8}header,nav,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header{justify-content:space-between;font-size:15px}h1{font-size:clamp(24px,4vw,34px);margin:.6em 0}
+button,input,select{font:inherit;background:#15293e;color:inherit;border:1px solid #405672;padding:10px 13px;border-radius:12px}
+button,summary,select{cursor:pointer}button:hover,:focus-visible{outline:2px solid #64ddf3}
+nav button{flex:1;font-size:16px;font-weight:bold;white-space:nowrap}
+[aria-current=true],.go{background:#ffca64;color:#0a1523;font-weight:700}
+video{display:block;width:100%;background:#15293e;border-radius:15px;aspect-ratio:16/9}
+#caption{color:#c7ddf2;margin:.6em 0}#gate,details{background:#15293e;padding:16px;border-radius:14px;margin:12px 0}
+#gate{border-left:5px solid #ffca64}#gate p{margin:8px 0}#reveal,#status{color:#80ebbf}
+#task{min-height:2.8em}label{cursor:pointer}input[type=checkbox]{width:19px;height:19px;vertical-align:middle;accent-color:#ffca64}
+input[inputmode]{width:8em;max-width:50%}button,select,input{min-height:44px}
+#auto{min-height:0}summary{font-weight:650}
+@media(max-width:590px){body{padding:12px;font-size:16px}nav button{padding:8px;font-size:15px}nav{display:grid;grid-template-columns:repeat(3,1fr)}nav button:nth-child(n+4){grid-column:span 1}nav button:last-child{grid-column:span 2}#task{margin:10px 0}}
+@media(max-width:370px){nav{grid-template-columns:repeat(2,minmax(0,1fr))}nav button{white-space:normal;min-width:0}nav button:last-child{grid-column:span 2}}
+</style>
+<header><a href="../index.html">← Все уроки</a><a href="variant-1.mp4" download>Скачать MP4</a></header>
+<h1>Контрольная · Вариант 1</h1>
+<nav aria-label="Задачи"></nav>
+<p id="task"></p>
+<video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Разбор пяти задач" data-src="variant-1.mp4">
+<track kind="subtitles" srclang="ru" label="Русский" src="subs.vtt">
+</video>
+<div id="gate" hidden aria-live="polite">
+<strong id="prompt"></strong>
+<p id="reveal"></p>
+<div class="row"><button id="hint">Подсказка</button><button id="resume" class="go">Показать решение ▶</button></div>
+</div>
+<p id="caption"></p>
+<div class="row"><button id="again">↺ Повторить задачу</button><label><input id="auto" type="checkbox" checked> Паузы для ответа</label></div>
+<details id="try"><summary>Решить эту задачу в тетради</summary>
+<p id="independent"></p>
+<form class="row"><input aria-label="Ответ числом" placeholder="Число" inputmode="decimal" required><span id="unit"></span>
+<select id="dir" aria-label="Направление" hidden><option value="">Куда?</option><option>Влево</option><option>Вправо</option></select><button class="go">Проверить</button></form>
+<p role="status" id="status"></p>
+<button id="explain">Показать разбор</button>
+</details>
+<details><summary>Ещё одна задача на эту тему</summary><p id="extra"></p><details><summary>Сверить ответ</summary><p id="key"></p></details></details>
+<script src="chapters.js"></script>
+<script src="captions.js"></script>
+<script src="player.js"></script>
+</html>

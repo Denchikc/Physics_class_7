@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тренировка · Физика 7 класс</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:780px;background:#0c1218;color:#edf5fc;font:17px/1.48 Nunito,system-ui,sans-serif;padding:18px}
+header,nav,.row,form{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+a,small{color:#9aceef;font-weight:700}
+nav{margin:18px 0}
+details{margin:12px 0}summary{cursor:pointer;padding:10px 14px;border-radius:13px;background:#182735;color:#ffcc73;font-weight:700}
+button,input{font:inherit;color:inherit;border:1px solid #3b5161;background:#182735;padding:10px 14px;border-radius:13px;font-weight:650}
+button{cursor:pointer}
+button:hover,:focus-visible{outline:2px solid #8ddcff}
+button:disabled{opacity:.5;cursor:default}
+nav button{flex:auto;font-size:15px}
+[aria-current=true],#next,form button,[aria-pressed=true]{background:#f5bb58;color:#12202c}
+h1{font-size:clamp(22px,4vw,30px);line-height:1.2;margin:7px 0 15px}
+h2{font-size:19px}
+svg{width:100%;display:block;background:linear-gradient(130deg,#173348,#102130);border-radius:18px}
+input{width:8em;max-width:50%}
+#feedback{color:#a9eac6;margin:12px 0}
+#choices{display:flex;flex-wrap:wrap;gap:8px}
+#tools{margin:16px 0;border-top:1px solid #283a49;padding-top:14px}
+#help{background:none;color:#b4dfff}
+progress{width:45%;accent-color:#6fdc97}
+[hidden]{display:none!important}
+@media(max-width:520px){nav button{width:45%;padding:9px 4px}body{padding:12px;font-size:16px}button{padding:10px}}
+</style>
+<header><a href="../index.html">← Все уроки</a><button id="voice" aria-pressed="false">Озвучка выкл</button></header>
+<details><summary></summary><nav aria-label="Тренировки"></nav></details>
+<main>
+<div class="row"><small id="step"></small><progress aria-label="Шаг урока"></progress></div>
+<h1 tabindex="-1"></h1>
+<svg viewBox="0 0 640 248" role="img"></svg>
+<div id="experiment" hidden>
+<label for="stiffness">Жёсткость справа · <output id="measure"></output></label>
+<input style="width:100%;max-width:none" id="stiffness" type="range" min="100" max="400" step="50" value="200">
+<small>Оба груза тянут с силой 4 Н. Слева k = 100 Н/м.</small>
+</div>
+<div id="loadPanel" hidden><label for="load">Нагрузка · <output id="force" for="load"></output></label><input style="width:100%;max-width:none" id="load" type="range" min="0" max="4" step="0.2" value="1"></div>
+<div id="labPanel" hidden>
+<div class="row"><button id="wood">Дерево</button><button id="rubber">Резина</button><button id="extra">Добавить груз</button></div>
+<small>Учебная модель · скорость постоянна</small>
+</div>
+<div id="pushPanel" hidden><label for="push">Толчок вправо · <output id="pushValue"></output></label><input style="width:100%;max-width:none" id="push" type="range" min="0" max="5" value="2"></div>
+<p id="line"></p>
+<h2 id="question"></h2>
+<div id="choices"></div>
+<form hidden><input aria-labelledby="question" inputmode="decimal" placeholder="Число" required><b id="unit"></b><button>Проверить</button></form>
+<div id="feedback" role="status"></div>
+<div class="row" id="tools"><button id="prev">Назад</button><button id="help">Подсказка</button><button id="next" hidden>Дальше →</button></div>
+<div class="row"><button id="repeat">Повторить сцену</button><button id="solve">Показать решение</button></div>
+</main>
+<audio preload="none"></audio>
+<script src="lessons.js"></script>
+<script src="friction.js"></script>
+<script src="draw.js"></script>
+<script src="app.js"></script>
+</html>
