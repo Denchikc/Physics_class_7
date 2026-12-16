@@ -19,6 +19,15 @@
 
 ## Уроки с паузами и подсказками
 
+Нажми «К задачам» под роликом. В паузе попробуй решить задачу на бумаге, затем нажми «Показать ответ». В треугольнике под роликом нажми на неизвестную величину. Повторное нажатие вернёт букву на место.
+
+- [Масса воды в бутылке и аквариуме](https://denchikc.github.io/Physics_class_7/massa.html?v=3)
+- [Плотность, масса и объём](https://denchikc.github.io/Physics_class_7/plotnost.html?v=3)
+- [Сила и равнодействующая](https://denchikc.github.io/Physics_class_7/sila.html?v=3)
+- [Сила тяжести и вес](https://denchikc.github.io/Physics_class_7/sila-tyazhesti.html?v=3)
+- [Сила упругости и закон Гука](https://denchikc.github.io/Physics_class_7/hooke.html?v=3)
+
+
 [Скачать все уроки и тренажёр одним архивом](https://github.com/Denchikc/Physics_class_7/archive/refs/heads/main.zip)
 
-Распакуй архив, открой папку `Physics_class_7-main` и запусти `index.html` в браузере. В меню можно выбрать разбор контрольной, уроки про массу, плотность, силу и силу тяжести или тренировку с задачами.
+Распакуй архив, открой папку `Physics_class_7-main` и запусти `index.html` в браузере. В меню можно выбрать разбор контрольной, любой из шести уроков или тренировку с задачами.
