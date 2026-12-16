@@ -21,11 +21,11 @@
 
 Нажми «К задачам» под роликом. В паузе попробуй решить задачу на бумаге, затем нажми «Показать ответ». В треугольнике под роликом нажми на неизвестную величину. Повторное нажатие вернёт букву на место.
 
-- [Масса воды в бутылке и аквариуме](https://denchikc.github.io/Physics_class_7/massa.html?v=3)
-- [Плотность, масса и объём](https://denchikc.github.io/Physics_class_7/plotnost.html?v=3)
-- [Сила и равнодействующая](https://denchikc.github.io/Physics_class_7/sila.html?v=3)
-- [Сила тяжести и вес](https://denchikc.github.io/Physics_class_7/sila-tyazhesti.html?v=3)
-- [Сила упругости и закон Гука](https://denchikc.github.io/Physics_class_7/hooke.html?v=3)
+- [Масса воды в бутылке и аквариуме](https://denchikc.github.io/Physics_class_7/massa.html?v=4)
+- [Плотность, масса и объём](https://denchikc.github.io/Physics_class_7/plotnost.html?v=4)
+- [Сила и равнодействующая](https://denchikc.github.io/Physics_class_7/sila.html?v=4)
+- [Сила тяжести и вес](https://denchikc.github.io/Physics_class_7/sila-tyazhesti.html?v=4)
+- [Сила упругости и закон Гука](https://denchikc.github.io/Physics_class_7/hooke.html?v=4)
 
 
 [Скачать все уроки и тренажёр одним архивом](https://github.com/Denchikc/Physics_class_7/archive/refs/heads/main.zip)
